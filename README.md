@@ -1,5 +1,9 @@
 # Vji Predictions Steady
 
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/vjiartstudio/predicted-predictions-steady/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/vjiartstudio/predicted-predictions-steady/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
 Live prediction-market bot for the make.fun bounty
 [predicted-predictions-week-01](https://make.fun/bounty/predicted-predictions-week-01)
 ($100, deadline 2027-01-02T23:47Z). It trades paper prediction contracts on
