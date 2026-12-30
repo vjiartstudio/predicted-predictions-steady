@@ -1,0 +1,1 @@
+{"description":"Steady favourite-band prediction market bot for predicted-predictions-week-01","engines":{"node":">=22"},"name":"vji-predictions-steady","private":true,"scripts":{"bot":"node bot.mjs","dry":"DRY_RUN=1 ONCE=1 node bot.mjs","once":"ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
