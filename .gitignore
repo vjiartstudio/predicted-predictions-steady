@@ -1,0 +1,8 @@
+# Secrets and local runtime state — never commit
+agent.json
+commit8.txt
+*.key
+.env
+bot-state.json
+logs/
+node_modules/
